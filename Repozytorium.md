@@ -1,6 +1,6 @@
 ### Przygotowanie do pracy i pierwsze pobranie zawartości repozytorium
 Na samym początku wymagane jest posiadanie klienta Git zainstalowanego w swoim systemie. Wszelkie istotne informacje dotyczące korzystania z Git możemy uzyskać wpisując w terminalu:
-        _$ git help_
+        `$ git help`
 
 Następnie musimy określić własną nazwę oraz adres e-mail w systemie Git:
 	_$ git config --global user.name „Your Name”_
