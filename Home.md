@@ -1,8 +1,8 @@
 Welcome to the RSO-16L wiki!
 
-# Projekt
+## Projekt
 * [Strona główna](https://github.com/Gonz8/RSO-16L/wiki/RSO-16L)
 
-# Intrukcje, tutoriale
+## Intrukcje, tutoriale
 * [Projekt](https://github.com/Gonz8/RSO-16L/wiki/RSO-16L)
 * [Dobre praktyki](https://github.com/Gonz8/RSO-16L/wiki/DobrePraktyki)
